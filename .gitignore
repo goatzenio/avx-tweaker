@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+bin/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+
+# IDE & Editor artifacts
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+.vscode/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
